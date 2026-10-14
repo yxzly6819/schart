@@ -1,7 +1,7 @@
 SRCS = $(shell find . -name "*.c")
 HEADERS = $(shell find . -name "*.h")
 TARGET = ./build/test
-CFLAGS = -Wall -Werror -g 
+CFLAGS = -Wall -Werror -O2 
 
 INPUT ?= 50
 
